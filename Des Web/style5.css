@@ -1,0 +1,154 @@
+.italia{
+    width: 300px;
+    height: 180px;
+    display: flex;
+    border: 1px solid black;
+}
+
+.italia .verde{
+    width: 33.33%;
+    background: green;
+}
+
+.italia .branco{
+    width: 33.33%;
+    background: white;
+}
+
+.italia .vermelho{
+    width: 33.33%;
+    background: red;
+}
+.belgica{
+    width: 300px;
+    height: 180px;
+    display: flex;
+    border: 1px solid black;
+}
+
+.preto{
+    width: 33.33%;
+    background: black;
+}
+
+.amarelo{
+    width: 33.33%;
+    background: yellow;
+}
+
+.vermelho{
+    width: 33.33%;
+    background: red;
+}
+.polonia{
+    width: 300px;
+    height: 180px;
+    border: 1px solid black;
+}
+
+.polonia .branco{
+    height: 50%;
+    background: white;
+}
+
+.polonia .vermelho{
+    height: 50%;
+    width: 100%;
+    background: red;
+}
+.alemanha{
+    width: 300px;
+    height: 180px;
+    border: 1px solid black;
+}
+
+.alemanha .preto{
+    height: 33.33%;
+    width: 100%;
+    background: black;
+}
+
+.alemanha .vermelho{
+    height: 33.33%;
+    width: 100%;
+    background: red;
+}
+
+.alemanha .amarelo{
+    height: 33.33%;
+    width: 100%;
+    background: gold;
+}
+.inglaterra{
+    width: 300px;
+    height: 180px;
+    background: white;
+    border: 1px solid black;
+    position: relative;
+}
+
+.inglaterra .vertical{
+    width: 40px;
+    height: 100%;
+    background: red;
+    position: absolute;
+    left: 130px;
+}
+
+.inglaterra .horizontal{
+    width: 100%;
+    height: 40px;
+    background: red;
+    position: absolute;
+    top: 70px;
+}
+.suecia{
+    width: 300px;
+    height: 180px;
+    background: #005293;
+    border: 1px solid black;
+    position: relative;
+}
+
+.suecia .vertical{
+    width: 35px;
+    height: 100%;
+    background: yellow;
+    position: absolute;
+    left: 90px;
+}
+
+.suecia .horizontal{
+    width: 100%;
+    height: 35px;
+    background: yellow;
+    position: absolute;
+    top: 72px;
+}
+.brasil{
+    width: 300px;
+    height: 180px;
+    background: green;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.losango{
+    width: 120px;
+    height: 120px;
+    background: yellow;
+    transform: rotate(45deg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circulo{
+    width: 70px;
+    height: 70px;
+    background: blue;
+    border-radius: 50%;
+    transform: rotate(-45deg);
+}

@@ -1,0 +1,8 @@
+.aviso{
+    width: 500px;
+    background-color: lightyellow;
+    border: 3px solid orange;
+    padding: 20px;
+    margin-top: 20px;
+    font-family: Verdana, sans-serif;
+}
